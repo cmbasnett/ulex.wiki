@@ -41,5 +41,11 @@ For example, we could define a generic `Stack` class that would allow us to push
 
 #typeof
 
+#arraycopy
+
+Copies the contents of one array to another.
+
+Copies 
+
 #sizeof
 Returns the size of the specified structure or data type.
