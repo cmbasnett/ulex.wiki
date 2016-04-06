@@ -1,2 +1,3 @@
-# `Class` modifiers
 * [[template]]
+* [[typeof]]
+* [[arraycopy]]
