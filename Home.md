@@ -2,6 +2,8 @@ Welcome to the `ulex` wiki!
 
 `ulex` is a pre-processor for the ucc compiler packaged with Red Orchestra: Ostfront. It aims to augment UnrealScript with a variety of modern compiler features such as [generic programming](https://en.wikipedia.org/wiki/Generic_programming) and [reflection](https://en.wikipedia.org/wiki/Reflection_(computer_programming)).
 
+# [[Keywords]]
+
 #template
 An additional `class` modifier keyword to allow compile-time generation of template classes.
 
@@ -43,9 +45,7 @@ For example, we could define a generic `Stack` class that would allow us to push
 
 #arraycopy
 
-Copies the contents of one array to another.
+Copies the contents of one static array to another. Compiler will perform a check to ensure that the lengths of the arrays are the same.
 
-Copies 
-
-#sizeof
-Returns the size of the specified structure or data type.
+# [[sizeof]]
+# Ternary operators
