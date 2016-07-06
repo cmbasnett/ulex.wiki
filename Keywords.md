@@ -1,3 +1,4 @@
 * [[template]]
 * [[typeof]]
 * [[arraycopy]]
+* [[constructor]]
