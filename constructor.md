@@ -35,7 +35,7 @@ private function _ctor_int_(int Capacity)
     Values.Length = Capacity;
 }
 ```
-Then, when a constructor allocation is encountered (eg. `new Foo(3)`), it is replaced with a call to the generated `static` `ctor` function:
+Then, when a constructor allocation is encountered (eg. `new Foo(3)`), it is replaced with a call to the generated `static` function:
 ```
 class'Foo'.static.Foo_ctor_int(3);
 ```
