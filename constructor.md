@@ -12,26 +12,16 @@ constructor(int Capacity)
 }
 ```
 # Usage
-
-```
-```
-
-# Usage
-When a constructor allocation is encountered:
-
+To allocate the `Foo` class and invoke the `(int)` constructor, use the following syntax:
 ```
 new Foo(3)
 ```
-it is replaced with a call to the generated `static` `ctor` function.
-```
-class'Foo'.static.ctor_int(3);
-```
-For the example above, this is the 
-```
-class Foo extends Object;
+#Known Limitations
+* Constructors of parent classes cannot be called from child classes.
 
-var array<string> Values;
-
+# Implementation
+For the example above, when the `constructor` is encountered, it is replaced with the following two functions:
+```
 static function Foo ctor_int(int Capacity)
 {
     local Foo A;
@@ -44,4 +34,8 @@ private function _ctor_int_(int Capacity)
 {
     Values.Length = Capacity;
 }
+```
+Then, when a constructor allocation is encountered (eg. `new Foo(3)`), it is replaced with a call to the generated `static` `ctor` function:
+```
+class'Foo'.static.ctor_int(3);
 ```
