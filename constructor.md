@@ -17,7 +17,7 @@ To allocate the `Foo` class and invoke the `(int)` constructor, use the followin
 new Foo(3)
 ```
 #Known Limitations
-* Constructors of parent classes cannot be called from child classes.
+* Constructors of the `super` cannot be called from child classes.
 
 # Implementation
 For the example above, when the `constructor` is encountered, it is replaced with the following two functions:
