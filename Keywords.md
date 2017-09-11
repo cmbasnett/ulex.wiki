@@ -2,3 +2,4 @@
 * [[typeof]]
 * [[arraycopy]]
 * [[constructor]]
+* [[enumcount]]
